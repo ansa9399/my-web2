@@ -1,0 +1,818 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.nav-bar {
+    width: 100%;
+    height: 10vh;
+    background-color: cadetblue;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    top: 0px;
+    opacity:.5;
+     /* transition: opacity 1s, translateY .1s;   */
+    z-index: 1000;
+}
+
+/* .seg1:hover~.nav-bar{
+    opacity:.5;
+    transform: translateY(5px);/* this effect cant be acheived here as nav is not after seg1 .../..or nav is not inside seg1 here it can be acheived using js8
+ }   */
+
+.navleft {
+    width: 20%;
+    height: 10vh;
+    background-color: #241E20;
+
+}
+
+.navleft img {
+    height: 89px;
+    width: 80%;
+    /* margin-left:1rem; */
+}
+
+.navright {
+    width: 80%;
+    height: 10vh;
+    background-color: #241E20;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+}
+
+.n1 {
+    width: 20%;
+    height: 10vh;
+    padding: 2rem 3rem;
+    border: 1px solid white;
+    text-decoration: none;
+    font-size: large;
+    font-weight: 1rem;
+    color: blanchedalmond;
+    box-sizing: border-box;
+}
+
+.n1:hover {
+    cursor: pointer;
+    color: #241E20;
+    background-color: #FFEBCD;
+}
+
+.navbottom {
+    position: relative;
+    top: 10vh;
+    height: 30px;
+    width: 100%;
+    background-color: #241E20;
+    box-sizing: border-box;
+
+}
+
+.navbottom ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: space-evenly;
+    padding-top: .5rem;
+
+}
+
+.seg1 {
+    width: 100%;
+     height:900px;
+    background-image: url(https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--fe8469ad-923a-4e2d-80eb-a54948b20040/group-shot-1920x1080.jpg?preferwebp=true&quality=65);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+   margin-top: 10vh;
+
+
+}
+
+.segin p {
+    font-family: cursive;
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: blanchedalmond;
+    padding: 1rem;
+    letter-spacing: .2rem;
+    margin-right: 3rem;
+
+
+}
+
+.seg2 {
+    width: 100%;
+    height: 850px;
+    position: relative;
+    /* width: 80%;
+        height: 600px;
+        background-color:#4C4341;  
+        margin-top:.1rem;
+       display:flex;
+       flex-direction: column;
+       position:relative; */
+}
+
+.seg21 {
+    width: 80%;
+    height: 600px;
+    background-color: #4C4341;
+    margin-top: .1rem;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.seg21 .top {
+    height: 50px;
+    width: 900px;
+    /* background-color: blueviolet; */
+    padding-top: 30px;
+}
+
+.seg21 .bottom {
+    height: 500px;
+    width: 100%;
+    /* background-color: rgb(78, 107, 133); */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: space-around; */
+
+}
+
+.bottom .one {
+    height: 320px;
+    width: 40%;
+    padding-bottom: 70px;
+    ;
+
+}
+
+.bottom .left {
+    /* background-color: azure; */
+    margin-left: 140px;
+    font-size: medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2rem 2rem;
+    color: blanchedalmond;
+}
+
+.bottom .right {
+    /* background-color: blanchedalmond; */
+    font-size: medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2rem 2rem;
+    color: blanchedalmond;
+}
+
+.top p {
+    padding: 2rem 4rem;
+    font-size: 4.4rem;
+    /* font-weight: bold; */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: blanchedalmond;
+}
+
+.overlap {
+    position: absolute;
+    height: 400px;
+    width: 990px;
+    /* background-color: aquamarine; */
+    left: 500px;
+    top: 450px;
+
+
+}
+
+.seg3 {
+    margin-top: .1rem;
+    height: 400px;
+    width: 100%;
+    display: flex;
+
+}
+
+.text {
+    height: 400px;
+    width: 50%;
+    /* background-color: blueviolet; */
+}
+
+.text p {
+    padding: 1.5rem 6rem;
+    letter-spacing: .4rem;
+    font-size: 5rem;
+    font-weight: bolder;
+    font-style: italic;
+    color: blanchedalmond;
+}
+
+.dish1 {
+    height: 400px;
+    ;
+    width: 50%;
+    /* background-color: blanchedalmond;  */
+    padding-left: 100px;
+}
+
+.dish1 img {
+    animation: movdish 22s linear 2s infinite;
+}
+
+@keyframes movdish {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    /* background-color: aquamarine; */
+    display: flex;
+}
+
+.dish2 {
+    width: 50%;
+    height: 100vh;
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.dish2 .up {
+    padding-top: 50px;
+    padding-left: 20px;
+}
+
+.dish2 .down {
+    padding-top: 250px;
+    padding-right: 150px;
+    /* background-color: beige; */
+}
+
+.dish2 img {
+    animation: movdish 22s linear 2s infinite reverse;
+}
+
+.dish3 {
+    width: 50%;
+    height: 100vh;
+    /* background-color: chartreuse; */
+}
+
+.dish3 .up1 {
+    padding-left: 40px;
+    padding-top: 40px;
+}
+
+.dish3 .down2 {
+    padding-left: 270px;
+}
+
+.dish3 img {
+    animation: movdish 22s linear 2s infinite;
+}
+
+.menu {
+    height: 100vh;
+    width: 100%;
+    /* background-color: bisque; */
+    display: flex;
+    flex-direction: column;
+}
+
+.block1 {
+    width: 100%;
+    height: 25vh;
+    /* background-color: cadetblue; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.block1 p {
+    letter-spacing: .1rem;
+    font-size: 15.77vw;
+    /* padding:2rem 4rem; */
+    color: #FFEBCD;
+    /* opacity: .5; */
+}
+
+.block2 {
+    width: 100%;
+    height: 75vh;
+    /* background-color: blue; */
+    /* display: inline-block; */
+    display: flex;
+    flex-direction: row;
+
+}
+
+.block2 .img-container {
+    width: 300px;
+    height: 100%;
+    margin-left: .1rem;
+    /* border: 2px solid #4C4341; */
+    z-index: 10;
+    transition: .3s ease-in-out;
+    filter: brightness(.5);
+    /*for keeping text on top*/
+    position: relative;
+
+}
+
+.block2 .b-1,
+.block2 .b-3 {
+    animation: movcontainer 6s linear 2s infinite alternate-reverse;
+    z-index: 10;
+}
+
+@keyframes movcontainer {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-70px);
+    }
+}
+
+.block2 .b-0,
+.block2 .b-2,
+.block2 .b-4 {
+    animation: mov-alternate-container 6s linear 1s infinite alternate;
+    z-index: 10;
+}
+
+@keyframes mov-alternate-container {
+    from {
+        transform: translatey(0);
+    }
+
+    to {
+        transform: translatey(30px);
+    }
+}
+
+.img-container:hover {
+    cursor: pointer;
+    filter: brightness(1);
+    /*note brighteness of image can be changed by filter lower value means less brightnessor darker...and value=1 means normal brightness...
+    overflow=hiddden is used to keep the extra portion of image not fiitting in container hidden*/
+
+}
+
+.img-container .overlay {
+    position: absolute;
+    left: 85px;
+    top: 55vh;
+}
+
+.img-container .overlay a {
+    text-decoration: none;
+    color: blanchedalmond;
+    font-size: 2.5rem;
+}
+
+#footer {
+    height: 85vh;
+    width: 100%;
+    background-color: #4C4341;
+    transform: translateY(-70px);
+    position: relative;
+    
+}
+
+
+.footer-topwrapper {
+    position: absolute;
+    /* this i did to keep the red border down from top
+    offooter*/
+    top: 170px;
+    height: 400px;
+    width: 100%;
+    border: 1px solid #FFEBCD;
+}
+
+.topwrap {
+    height: 10vh;
+    width: 80%;
+    /* border:2px solid #FFEBCD;  */
+    margin: 30px 140px;
+}
+
+.topwrap ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+
+}
+
+.topwrap ul li {
+    margin: .3rem 3.5rem;
+    padding: 1rem .4rem;
+    /* background-color: bisque */
+
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #FFEBCD;
+}
+
+ul li a:hover {
+    cursor: pointer;
+    color: whitesmoke;
+}
+
+.bottomwrap {
+    width: 80%;
+    height: 10vh;
+    margin-left: 140px;
+    /* border: 1px solid #FFEBCD;  */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 1rem;
+}
+
+.bottomwrap p {
+    padding-top: .6rem;
+    font-size: 1rem;
+    color: #FFEBCD;
+}
+
+#box {
+    height: 40px;
+    width: 190px;
+    border: 1px solid #FFEBCD;
+    padding-top: .6rem;
+    padding-left: 3rem;
+    color: #FFEBCD;
+}
+
+#box:hover {
+    cursor: pointer;
+    background-color: #FFEBCD;
+    color: #4C4341;
+}
+
+.footerend {
+    height: 20vh;
+    width: 80%;
+    margin-left: 140px;
+    /* border:1px solid red; */
+    position: absolute;
+    top: 60vh;
+}
+
+.footerend p {
+    margin: 20px 240px;
+    color: #FFEBCD;
+}
+
+/* css for about page */
+.about-main {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(https://d3nrav7vo3lya8.cloudfront.net/categories/seasonal-desserts/japanese%20summer%20desserts.webp );
+    background-size: cover;
+    background-position: center;
+}
+
+.main-text p {
+    font-size: 8rem;
+    font-weight: 4rem;
+    font-style: italic;
+    color: #FFEBCD;
+    position: relative;
+    top: 25vh;
+    left: 10px;
+}
+
+.about-description {
+    min-height: 700px;
+    width: 100%;
+    /* background-color: cornflowerblue; */
+    display: flex;
+    flex-direction: row;
+    overflow-y: hidden;
+}
+
+.left-description {
+    height: 700px;
+    width: 700px;
+    padding: 2rem;
+    box-sizing: border-box;
+    /* background-color: hotpink;  */
+    
+}
+
+
+.right-description {
+    width: 800px;
+    height: 700px;
+    box-sizing: border-box;
+}
+
+.hero-wrapper {
+    height: 100vh;
+    width: 100%;
+    /* background-color: #031013; */
+    /* background-color: aqua; */
+    background-color: #031013;
+
+}
+
+.wrappertop {
+    height: 40vh;
+    width: 100%;
+    background-color: #031013;
+    padding: 3rem;
+}
+
+.wrappertop h4 {
+    font-size: 2rem;
+    font-style: italic;
+    margin-top: 2rem;
+    color: #FFEBCD;
+
+}
+
+.wrappertop h1 {
+    font-size: 4rem;
+    font-style: italic;
+    /* margin:10rem; */
+    color: #FFEBCD;
+    padding: 3rem 0rem 0rem 3rem;
+
+}
+
+.wrapperbottom {
+    height: 60vh;
+    width: 100%;
+    box-sizing: border-box;
+    /* background-color: crimson; */
+    /* padding:10rem 7rem; */
+    display: flex;
+    flex-direction: row;
+}
+
+.wrapleft {
+    height: 60vh;
+    width: 40%;
+    /* background-color: brown; */
+
+}
+
+.wrapleft h3 {
+    font-size: 4rem;
+    font-style: italic;
+    color: #FFEBCD;
+    padding: 4rem 0rem 0rem 6rem;
+}
+
+.wrapleft h1 {
+    font-size: 6rem;
+    color: #FFEBCD;
+    font-style: italic;
+    padding: 5rem 0rem 0rem 7rem;
+}
+
+.wrapright {
+    width: 60%;
+    height: 60vh;
+    padding: 3rem 2rem;
+    /* background-color: chocolate; */
+
+}
+
+/*footer for about same as home page with only one change*/
+#footer2 {
+    height: 85vh;
+    width: 100%;
+    background-color: #4C4341;
+    /* transform: translateY(-70px); */
+    position: relative;
+    overflow: hidden;
+}
+.footer--logo{
+    height:140px;
+    width:100%;
+    /* background-color: aquamarine; */
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer--logo img{
+    margin-top: 25px;
+border:1px solid #FFEBCD;
+padding:.7rem;
+border-radius: 50%;
+transition: scale 2s ease-in-out;
+}
+.footer--logo img:hover{
+    background-color: #241E20;
+    transform: scale(1.4);
+}
+/*this section is for catering*/
+
+.catering-main{
+    width:100vw;
+    height:100vh;
+    background-image: url(https://cdn.prod.website-files.com/63d06722a6f6c82db2e3292f/64ec56a57c616175d7ef44c7_AdobeStock_625630427.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.catering-main p{
+    font-size: 9rem;
+    font-weight: 5rem;
+    font-style: italic;
+    color:#FFEBCD;
+    padding:17rem 0rem 0rem 5rem;
+}
+.form-catering{
+    height:120vh;
+    width:100vw;
+    box-sizing: border-box;
+    /* background-color: aquamarine; */
+}
+#cater {
+width:100%;
+height:55vh;
+/* background-color:pink; */
+margin-top: .1rem;
+
+}
+#cater .para{
+    font-size: 17rem;
+    font-style:normal;
+    font-weight: 7rem;
+    letter-spacing: 2rem;
+    color: #FFEBCD;
+    padding-left: 5rem;
+}
+.cater2{
+     display:flex; 
+     flex-direction: row;
+}
+#form-fill{
+    width:50vw;
+    height:65vh;
+    box-sizing: border-box;
+    padding:2rem 7rem 2rem 2rem;
+    /* background-color: darkseagreen; */
+    /* background-color: yellow; */
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+form .ist{
+    padding:.2rem 10rem;
+    margin:.6rem auto;
+    text-align: start;
+    border-radius: 3px;
+    border:none;
+    outline:none;
+    background-color:#FFEBCD;
+    color:black;
+}
+form label{
+padding-left: 4rem;
+color:#3F3F3F;
+font-size: 1.2rem;
+}
+.btn{
+    margin-top:2rem;
+    width:fit-content;
+    padding:.6rem;
+    margin-left: 27rem;
+    border-radius: 5px;
+    border:none;
+    outline: none;
+    background-color: #FFEBCD;
+    font-size: 1.2rem;
+    font-style: normal;
+}
+ .images{
+    height:65vh;
+    width:50%;
+    position: relative;
+    background-image: url(https://tse1.mm.bing.net/th?id=OIP.pWh1P4Nekawg7mjLV_OrmAHaEo&pid=Api&P=0&h=180);
+    background-size:cover;
+    background-repeat: no-repeat;
+}  
+/* this is for the gallery*/
+.hero-gallery{
+    height:100vh;
+    width:100%;
+    background-image: url(https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero-gallery p{padding-top:5rem;
+    font-size: 8rem;
+    color:#FFEBCD;
+    font-weight: 4rem;
+}
+.container-gallery{
+    margin-top: .1rem;
+    height:400px;
+    width: 100%;
+    background-image: url(https://adachirestaurant.com/wp-content/uploads/2020/11/gallery.jpg);
+    background-position:center ;
+    background-size:cover ;
+    background-repeat: no-repeat; 
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+ #txt-vedio{
+    font-size: 4rem;
+    color:#FFEBCD;
+    height:50px;
+    width:fit-content;
+    margin-bottom: 4rem;
+
+} 
+.vedio{
+    height:60px;
+    width:fit-content;
+    /* background-color: aquamarine; */
+     font-size: 2rem; 
+   
+    padding:1rem;
+    border:1px solid bisque;
+    filter:brightness(1);
+
+}
+.vedio a{
+    text-decoration: none;
+    color:#3F3F3F;
+}
+.vedio:hover{
+    background-color: #FFEBCD;
+}
+.container-gallery:hover{
+    filter:brightness(.7);
+}
+article{
+    height:15vh;
+    width: 100%;
+    color:#EBDFD4;
+    padding:40px 500px;
+    font-size: 3rem;
+}
+.gallery-pic{
+    height:max-content;
+    width:100%;
+    background-color: white;
+    margin-top: .1rem;
+}
+.gallery-pic {
+    display:grid;
+    grid-template-columns: auto auto auto auto ;
+    padding:30px;
+gap:10px;
+}
+.gallery-pic .grid-item{
+    /* border:1px solid red; */
+    height:70vh;
+    transition: translatey 2s ease-in ;
+
+}
+.grid-item img{
+    width:350px;
+    height:100%;
+    transition:rotatey 2s;
+    filter:brightness(0.4);
+}
+.grid-item img:hover{
+    filter:brightness(1);
+}
